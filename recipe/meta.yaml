@@ -3,7 +3,7 @@
 
 package:
   name: r-mertools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 14705e6547a8d06531523cbcb9f82ed9268fd2212581cef08bf75224070ad623
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
